@@ -99,11 +99,13 @@ impl Launcher {
         let default = self.team(DEFAULT_TEAM_NUMBER).clone();
         self.settings.game.teams[Side::Home] = TeamParams {
             number: default.number,
+            name: default.name.clone(),
             field_player_color: default.field_player_colors[0],
             goalkeeper_color: default.goalkeeper_colors[0],
         };
         self.settings.game.teams[Side::Away] = TeamParams {
             number: default.number,
+            name: default.name,
             field_player_color: default.field_player_colors[1],
             goalkeeper_color: default.goalkeeper_colors[1],
         };
@@ -251,6 +253,7 @@ impl Launcher {
                 if number != team_number {
                     *params = TeamParams {
                         number,
+                        name: team.name.clone(),
                         field_player_color: team.field_player_colors[0],
                         goalkeeper_color: team.goalkeeper_colors[0],
                     };

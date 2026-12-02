@@ -96,6 +96,8 @@ pub struct CompetitionParams {
 pub struct TeamParams {
     /// The number which globally identifies the team within the league.
     pub number: u8,
+    /// The name of the team.
+    pub name: String,
     /// The jersey color of the field players.
     pub field_player_color: Color,
     /// The jersey color of the goalkeeper.

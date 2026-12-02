@@ -325,6 +325,7 @@ pub fn make_launch_data(config_directory: &Path, args: Args) -> Result<LaunchDat
             }
             Ok(Some(TeamParams {
                 number: team.number,
+                name: team.name.clone(),
                 field_player_color: team.field_player_colors[0],
                 goalkeeper_color: team.goalkeeper_colors[0],
             }))
@@ -345,6 +346,7 @@ pub fn make_launch_data(config_directory: &Path, args: Args) -> Result<LaunchDat
                     .unwrap_or(TeamParams
                 {
                     number: default_team.number,
+                    name: default_team.name.clone(),
                     field_player_color: default_team.field_player_colors[0],
                     goalkeeper_color: default_team.goalkeeper_colors[0],
                 }),
@@ -353,6 +355,7 @@ pub fn make_launch_data(config_directory: &Path, args: Args) -> Result<LaunchDat
                     .unwrap_or(TeamParams
                 {
                     number: default_team.number,
+                    name: default_team.name.clone(),
                     field_player_color: default_team.field_player_colors[1],
                     goalkeeper_color: default_team.goalkeeper_colors[1],
                 }),
